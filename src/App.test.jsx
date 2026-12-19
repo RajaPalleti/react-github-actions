@@ -13,12 +13,12 @@ describe('App Component', () => {
     })).toBeInTheDocument()
   })
 
-//   it('should display the second heading', () => {
-//     render(<App />)
+  it('should display the second heading', () => {
+    render(<App />)
 
-//     expect(
-//       screen.getByText('React github actions added 2')
-//     ).toBeInTheDocument()
-//   })
+    expect(
+      screen.getByText('React github actions added 2')
+    ).toBeInTheDocument()
+  })
 
 })
