@@ -24,6 +24,7 @@ jobs:
 
             - name: run ES Lint in app
               run: npm run lint
+
               
             - name: make react build
               run: npm run build
